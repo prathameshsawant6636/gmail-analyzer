@@ -1,0 +1,82 @@
+[
+  {
+    "id": "sample-1",
+    "account": "work.demo@gmail.com",
+    "sender": "Priya Nair <priya.nair@acme-corp.com>",
+    "subject": "URGENT: Production API latency spike — can you check logs?",
+    "date": "2026-12-05T11:45:00+05:30",
+    "snippet": "Hi, our EU gateway is seeing 502 errors since 11:15 AM. Can you review the recent deployment logs and share an update ASAP?"
+  },
+  {
+    "id": "sample-2",
+    "account": "work.demo@gmail.com",
+    "sender": "Marcus Chen <m.chen@acme-corp.com>",
+    "subject": "Q1 Roadmap Sync Meeting — Thursday 2 PM",
+    "date": "2026-12-05T10:20:00+05:30",
+    "snippet": "Hey team, let's lock in the Q1 engineering roadmap meeting for Thursday at 2:00 PM IST. Please reply with any agenda items you want covered."
+  },
+  {
+    "id": "sample-3",
+    "account": "personal.demo@gmail.com",
+    "sender": "Rohan Kulkarni <rohan.k@gmail.com>",
+    "subject": "Weekend trek plan & dinner",
+    "date": "2026-12-05T09:10:00+05:30",
+    "snippet": "Hey! Are we still on for the Saturday morning trek and dinner afterward? Let me know what time works best for you."
+  },
+  {
+    "id": "sample-4",
+    "account": "personal.demo@gmail.com",
+    "sender": "CloudStore Deals <deals@cloudstore.example.com>",
+    "subject": "Flash Sale: 40% off mechanical keyboards this weekend!",
+    "date": "2026-12-05T08:00:00+05:30",
+    "snippet": "Limited time offer! Use code KEY40 at checkout for 40% off wireless mechanical keyboards and free shipping. Unsubscribe anytime."
+  },
+  {
+    "id": "sample-5",
+    "account": "work.demo@gmail.com",
+    "sender": "GitHub Notifications <notifications@github.com>",
+    "subject": "[acme/backend] PR #412 merged into main",
+    "date": "2026-12-04T19:35:00+05:30",
+    "snippet": "Pull request #412 (Refactor rate limiter middleware) was merged by Sarah Jenkins. All CI checks passed successfully."
+  },
+  {
+    "id": "sample-6",
+    "account": "personal.demo@gmail.com",
+    "sender": "Oakwood Apartments <management@oakwoodapts.example.com>",
+    "subject": "Urgent: Water maintenance notice & parking sticker verification",
+    "date": "2026-12-04T17:15:00+05:30",
+    "snippet": "Building B water supply will be shut off tomorrow from 10 AM to 1 PM. Please reply with your vehicle plate number to renew your parking pass."
+  },
+  {
+    "id": "sample-7",
+    "account": "work.demo@gmail.com",
+    "sender": "Elena Rostova <elena@northstar.io>",
+    "subject": "Updated SOW and timeline for analytics dashboard",
+    "date": "2026-12-04T15:00:00+05:30",
+    "snippet": "Thanks for sending the draft proposal. Could you confirm whether the milestone 2 delivery date includes QA sign-off? Please reply by EOD Friday."
+  },
+  {
+    "id": "sample-8",
+    "account": "personal.demo@gmail.com",
+    "sender": "StreamFlix <info@streamflix.example.com>",
+    "subject": "New sci-fi releases & 25% off annual plan",
+    "date": "2026-12-04T11:30:00+05:30",
+    "snippet": "Catch the biggest premieres of December. Upgrade today for a special 25% discount on your annual subscription. Manage preferences or unsubscribe."
+  },
+  {
+    "id": "sample-9",
+    "account": "personal.demo@gmail.com",
+    "sender": "Ananya Sharma <ananya.sharma@gmail.com>",
+    "subject": "Photos from Mom's birthday dinner",
+    "date": "2026-12-03T21:40:00+05:30",
+    "snippet": "Hi! Just uploaded all the family photos from Mom's birthday dinner to the shared album. Hope you have a relaxing weekend ahead."
+  },
+  {
+    "id": "sample-10",
+    "account": "work.demo@gmail.com",
+    "sender": "Metro Transit Alerts <noreply@metrotransit.example.com>",
+    "subject": "Monthly pass receipt for December 2026",
+    "date": "2026-12-03T08:45:00+05:30",
+    "snippet": "Thank you for your payment of $65.00. Your December commuter pass is active and ready for use."
+  }
+]
